@@ -38,9 +38,13 @@ In order to get a good score, players will have to try to shoot as many things a
 ### Technical
 
 #### Scenes
-* The game starts with a title screen to prompt the player to start. (After MVP) leaderboards, achievements, and settings can be accessed through here.
-* The first level takes place in space with the player taking control of a spaceship and facing obstacles like the ones listed above. This scene ends after a certain period of time has passed.
+* MainMenu - The game starts with a title screen to prompt the player to start. (After MVP) leaderboards, achievements, and settings can be accessed through here.
+* SpaceScene - The first level takes place in space with the player taking control of a spaceship and facing obstacles like the ones listed above. This scene ends after a certain period of time has passed.
 * (After MVP) the next few scenes will take place in other settings like in the air, streets, or underwater. The vehicle and obstacles will change to coincide with the level's environment, and like the space level, will end after a certain period of time.
+//GameScene
+//Player
+//Enemies
+//LevelScene - ...
 
 #### Controls/Input
 To move the vehicle, players have to subtly tilt the screen left and right. They tap the screen to shoot projectiles to destroy enemies and obstacles.
@@ -67,7 +71,7 @@ To move the vehicle, players have to subtly tilt the screen left and right. They
 ---
 
 ### MVP Milestones
-[The overall milestones of first playable build, core gameplay, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
+The goal is to create a title screen and space level
 
 #### Week 1
 _planning your game_
@@ -79,13 +83,14 @@ _finishing a playable build_
 * Get core gameplay mechanic done (controls and collision detection)
 * Get art assets for scenes
 * Add other enemies
-* End level
+* End level/Have a scoring system
 
 #### Week 3
 _debugging and tweaking_
 * Implement score and health bar
 * Main menu setup
 * Debugging and user testing begins
+* Develop algorithm
 
 #### Week 4
 _completing the MVP_
@@ -99,6 +104,7 @@ _starting the polish_
 * All scenes look aesthetically pleasing
 * Create particle effects for obstacles and vehicle
 * Tweaking gameplay balance
+* Add animations
 
 #### Week 6
 _submitting to the App Store_
