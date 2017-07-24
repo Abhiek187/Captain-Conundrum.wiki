@@ -1,1 +1,1 @@
-Welcome to the My-Shooter-Game wiki!
+Welcome to the Captain-Conundrum wiki!
