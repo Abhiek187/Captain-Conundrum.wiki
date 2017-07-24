@@ -1,4 +1,4 @@
-Welcome to the My-Shooter-Game wiki!
+Welcome to the Captain-Conundrum wiki!
 
 ## Table of Contents
   * [Game Design](#game-design)
@@ -71,7 +71,7 @@ To move the vehicle, players have to subtly tilt the screen left and right. They
 ---
 
 ### MVP Milestones
-The goal is to create a title screen and space level
+The goal is to create a title screen and space level with a working algorithm.
 
 #### Week 1
 _planning your game_
