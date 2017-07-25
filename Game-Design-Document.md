@@ -76,12 +76,13 @@ The goal is to create a title screen and space level with a working algorithm.
 #### Week 1
 _planning your game_
 * Team Hackathon
+* Get art assets and music for scenes
 * Have basic space scene layout ready
+* Main menu, settings, and space scene ready
 
 #### Week 2
 _finishing a playable build_
 * Get core gameplay mechanic done (controls and collision detection)
-* Get art assets for scenes
 * Add other enemies
 * End level/Have a scoring system
 
