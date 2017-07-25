@@ -39,12 +39,10 @@ In order to get a good score, players will have to try to shoot as many things a
 
 #### Scenes
 * MainMenu - The game starts with a title screen to prompt the player to start. (After MVP) leaderboards, achievements, and settings can be accessed through here.
+* Options - The player has access to other features, including configuring the controls, customizing the vehicle, toggling music, and (after MVP) viewing leaderboards and achievements.
 * SpaceScene - The first level takes place in space with the player taking control of a spaceship and facing obstacles like the ones listed above. This scene ends after a certain period of time has passed.
 * (After MVP) the next few scenes will take place in other settings like in the air, streets, or underwater. The vehicle and obstacles will change to coincide with the level's environment, and like the space level, will end after a certain period of time.
-//GameScene
-//Player
-//Enemies
-//LevelScene - ...
+//Player, Enemies, etc...
 
 #### Controls/Input
 To move the vehicle, players have to subtly tilt the screen left and right. They tap the screen to shoot projectiles to destroy enemies and obstacles.
@@ -77,11 +75,11 @@ The goal is to create a title screen and space level with a working algorithm.
 _planning your game_
 * Team Hackathon
 * Get art assets and music for scenes
-* Have basic space scene layout ready
-* Main menu, settings, and space scene ready
 
 #### Week 2
 _finishing a playable build_
+* Have basic space scene layout ready
+* Main menu, settings, and space scene ready
 * Get core gameplay mechanic done (controls and collision detection)
 * Add other enemies
 * End level/Have a scoring system
