@@ -80,6 +80,8 @@ _planning your game_
 _finishing a playable build_
 * Have basic space scene layout ready
 * Main menu, settings, and space scene ready
+* World scrolling
+* Setup tutorial section
 * Get core gameplay mechanic done (controls and collision detection)
 * Add other enemies
 * End level/Have a scoring system
