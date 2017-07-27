@@ -38,6 +38,9 @@ In order to get a good score, players will have to try to shoot as many things a
 ### Technical
 
 #### Scenes
+![Early Build](https://github.com/Abhiek187/Captain-Conundrum/blob/master/prototype_TitleScreen.jpg)
+![Early Build](https://github.com/Abhiek187/Captain-Conundrum/blob/master/prototype_Options.jpg)
+![Early Build](https://github.com/Abhiek187/Captain-Conundrum/blob/master/prototype_SpaceScene.jpg)
 * MainMenu - The game starts with a title screen to prompt the player to start. (After MVP) leaderboards, achievements, and settings can be accessed through here.
 * Options - The player has access to other features, including configuring the controls, customizing the vehicle, toggling music, and (after MVP) viewing leaderboards and achievements.
 * SpaceScene - The first level takes place in space with the player taking control of a spaceship and facing obstacles like the ones listed above. This scene ends after a certain period of time has passed.
