@@ -59,6 +59,7 @@ To move the vehicle, players have to subtly tilt the screen left and right. They
   * GameOver - handles logic of the game over screen
   * GameViewController - controls how the game is loaded on screen
   * MSButtonNode - provides resources to include buttons in game scenes
+  * CGFloat+Extensions - provides more functions for SpriteKit
 * SKS
   * MainMenu.sks - title screen and settings
   * SpaceScene.sks - space gameplay scene
@@ -86,22 +87,21 @@ _finishing a playable build_
 * World scrolling
 * Setup tutorial section
 * Get core gameplay mechanic done (controls and collision detection)
-* Add other enemies
-* End level/Have a scoring system
+* Add enemies
+* End level/Have a scoring system w/ high score
+* Implement health bar
 
 #### Week 3
 _debugging and tweaking_
-* Implement score and health bar
-* Main menu setup
 * Debugging and user testing begins
-* Develop algorithm
+* Start listening to feedback
+* Develop algorithm for gameplay
 
 #### Week 4
 _completing the MVP_
 * Create a loop for space scene and increase difficulty
 * All scenes transition properly
-* High score set
-* Start listening to feedback
+* Add music and sound effects
 
 #### Week 5
 _starting the polish_
@@ -109,10 +109,12 @@ _starting the polish_
 * Create particle effects for obstacles and vehicle
 * Tweaking gameplay balance
 * Add animations
+* Release 1st version publicly
 
 #### Week 6
 _submitting to the App Store_
 * Complete all finishing touches
+* Look at reviews
 * Prepare game pitch
 * Demo Day!
 
