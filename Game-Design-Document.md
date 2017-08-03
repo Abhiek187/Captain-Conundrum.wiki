@@ -96,19 +96,19 @@ _debugging and tweaking_
 * Debugging and user testing begins
 * Start listening to feedback
 * Develop algorithm for gameplay
+* Create a loop for space scene and increase difficulty
+* Add animations
+* Create particle effects for obstacles and vehicle
 
 #### Week 4
 _completing the MVP_
-* Create a loop for space scene and increase difficulty
 * All scenes transition properly
 * Add music and sound effects
 
 #### Week 5
 _starting the polish_
 * All scenes look aesthetically pleasing
-* Create particle effects for obstacles and vehicle
 * Tweaking gameplay balance
-* Add animations
 * Release 1st version publicly
 
 #### Week 6
