@@ -103,8 +103,10 @@ _debugging and tweaking_
 #### Week 4
 _completing the MVP_
 * All scenes transition properly
+* Add functionality to options
 * Include Launch Screen
 * Add music and sound effects
+* Add power ups
 
 #### Week 5
 _starting the polish_
