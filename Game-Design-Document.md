@@ -47,7 +47,7 @@ In order to get a good score, players will have to try to shoot as many things a
 * (After MVP) the next few scenes will take place in other settings like the air, streets, and underwater. The vehicle and obstacles will change to coincide with the level's environment, and like the space level, will end after a certain period of time.
 
 #### Controls/Input
-To move the vehicle, players have to subtly tilt the screen left and right. They tap the screen to shoot projectiles and destroy enemies and obstacles. They can also hold down to continuously fire. Players can pause whenever they need to.
+To move the vehicle, players have to subtly tilt the screen left and right. They tap the screen to shoot projectiles and destroy enemies and obstacles. They can also hold down to continuously fire. Players can pause whenever they need to. (After MVP) players have the option to move with a joystick.
 
 #### Classes/SKS
 * Classes
@@ -58,6 +58,7 @@ To move the vehicle, players have to subtly tilt the screen left and right. They
   * GameViewController - controls how the game is loaded on screen
   * MSButtonNode - provides resources to include buttons in game scenes
   * CGFloat+Extensions - provides more functions for SpriteKit
+  * JoystickNode - provides resources for joystick support
 * SKS
   * MainMenu.sks - title screen
   * SpaceScene.sks - space gameplay scene
@@ -70,7 +71,7 @@ To move the vehicle, players have to subtly tilt the screen left and right. They
 ---
 
 ### MVP Milestones
-The goal is to create a title screen and space level with a working algorithm. I got more done than expected and was able to include power ups, sound, and functionality in the settings outside of game center compatibility.
+The goal is to create a title screen and space level with a working algorithm. I got more done than expected and was able to include power ups, sound, and functionality in the settings outside of game center compatibility and joystick support.
 
 #### Week 1
 _planning your game_
@@ -115,6 +116,8 @@ _starting the polish_
 _submitting to the App Store_
 * Complete all finishing touches
 * Look at reviews
+* Add game center compatibility
+* Include Ishawn's joystick
 * Prepare game pitch
 * Demo Day!
 
